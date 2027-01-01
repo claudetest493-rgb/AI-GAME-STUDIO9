@@ -33,7 +33,7 @@ const upload = multer({
     fileSize: 8 * 1024 * 1024,
     files: 4,
     fields: 3,
-    fieldSize: MAX_MESSAGE_LENGTH,
+    fieldSize: MAX_MESSAGE_LENGTH * 4,
     fieldNameSize: 50,
     parts: 7
   },
