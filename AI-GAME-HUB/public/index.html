@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>AI-GAME-HUB</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">AI</div><div><b>AI-GAME-HUB</b><small>غرفة عمليات فريق Solaria</small></div></div>
+  <span id="status" class="status">يفحص الاتصال…</span>
+</header>
+<main>
+  <section class="intro">
+    <p class="eyebrow">AI-GAME-STUDIO9 · UNITY 6</p>
+    <h1>اجتماع الفريق</h1>
+    <p>أرسل رسالة أو صورًا، واختر أعضاء الفريق الذين تريد إشراكهم.</p>
+  </section>
+  <section class="agents">
+    <label class="agent"><input type="checkbox" value="chatgpt" checked><span class="avatar purple">C</span><span><b>ChatGPT</b><small>مدير المشروع</small></span></label>
+    <label class="agent"><input type="checkbox" value="gemini" checked><span class="avatar blue">G</span><span><b>Gemini</b><small>التصميم والإبداع</small></span></label>
+    <label class="agent"><input type="checkbox" value="deepseek" checked><span class="avatar green">D</span><span><b>DeepSeek</b><small>البرمجة والجودة</small></span></label>
+  </section>
+  <section id="feed" class="feed">
+    <div class="welcome"><div class="welcome-icon">✦</div><h2>أهلًا بك في غرفة الفريق</h2><p>اكتب طلبًا، أرفق صورًا مرجعية، ثم اضغط إرسال. سيرد كل نموذج متصل بشكل مستقل.</p></div>
+  </section>
+  <form id="composer" class="composer">
+    <div id="previews" class="previews"></div>
+    <textarea id="message" rows="2" placeholder="اكتب رسالة للفريق…"></textarea>
+    <div class="compose-bottom">
+      <label class="attach" for="images">＋ إرفاق صور</label>
+      <input id="images" type="file" accept="image/*" multiple hidden>
+      <small>حتى 4 صور · 8MB لكل صورة</small>
+      <button id="send" type="submit">إرسال للفريق ↑</button>
+    </div>
+  </form>
+  <p class="privacy">مفاتيح API محفوظة على الخادم فقط. لا تضعها داخل ملفات الواجهة أو المستودع العام.</p>
+</main>
+<script src="app.js"></script>
+</body></html>
